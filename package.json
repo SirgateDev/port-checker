@@ -1,0 +1,40 @@
+{
+  "name": "port-checker",
+  "version": "1.0.0",
+  "description": "A quiet TCP port checker for the command line.",
+  "keywords": [
+    "cli",
+    "port",
+    "scanner",
+    "tcp",
+    "network",
+    "security"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "port-checker": "./src/cli.js",
+    "pc": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --check src/args.js && node --check src/ports.js && node --check src/scan.js && node --check src/ui.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SirgateDev/port-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SirgateDev/port-checker/issues"
+  },
+  "homepage": "https://github.com/SirgateDev/port-checker#readme"
+}
